@@ -1,0 +1,26 @@
+[project]
+name = "energy-forecast"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "entsoe-py>=0.7.11",
+    "holidays>=0.94",
+    "ipykernel>=7.2.0",
+    "jupyterlab>=4.5.6",
+    "lightgbm>=4.6.0",
+    "matplotlib>=3.10.8",
+    "mlflow>=1.27.0",
+    "openmeteo-requests>=1.7.5",
+    "pandas>=3.0.2",
+    "pyarrow>=23.0.1",
+    "python-dotenv>=1.2.2",
+    "requests>=2.33.1",
+    "requests-cache>=1.3.1",
+    "retry-requests>=2.0.0",
+    "scikit-learn>=1.8.0",
+    "scipy>=1.17.1",
+    "seaborn>=0.13.2",
+    "shap>=0.51.0",
+]
